@@ -1,0 +1,387 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #262626;
+}
+
+button, input, textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 29px;
+    color: #d62976;
+    margin-bottom: 35px;
+}
+
+/* LOGIN */
+
+.auth-screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #fafafa;
+}
+
+.auth-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    padding: 35px;
+    width: 100%;
+    max-width: 390px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #777;
+    margin: -20px 0 30px;
+}
+
+.auth-card h2 {
+    margin-bottom: 20px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+}
+
+.auth-card input:focus,
+textarea:focus {
+    border-color: #d62976;
+}
+
+.auth-card button,
+#createPostBtn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #d62976;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.switch-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.switch-text a {
+    color: #d62976;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.message {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #d62976;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    width: 245px;
+    height: 100vh;
+    background: white;
+    border-right: 1px solid #ddd;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-btn {
+    text-align: left;
+    padding: 14px;
+    border: none;
+    background: white;
+    font-size: 17px;
+    border-radius: 8px;
+    color: #333;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+    background: #fce7f3;
+    color: #d62976;
+}
+
+.logout-btn {
+    margin-top: auto;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+}
+
+/* MAIN */
+
+.main-content {
+    margin-left: 245px;
+    padding: 30px;
+    max-width: 1050px;
+    margin-right: auto;
+}
+
+.page {
+    max-width: 650px;
+    margin: auto;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* STORIES */
+
+.stories {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 18px;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.story {
+    min-width: 65px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.story-circle {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: auto auto 7px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #feda75, #d62976, #962fbf);
+    border: 3px solid white;
+    outline: 2px solid #d62976;
+}
+
+.add-story {
+    background: #fce7f3;
+    color: #d62976;
+}
+
+/* CREATE POST */
+
+.create-post {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.create-post h3 {
+    margin-bottom: 15px;
+}
+
+.create-post textarea {
+    width: 100%;
+    height: 85px;
+    resize: vertical;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.create-post input {
+    display: block;
+    margin-bottom: 15px;
+    max-width: 100%;
+}
+
+#createPostBtn {
+    max-width: 150px;
+}
+
+/* POSTS */
+
+.post-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #d62976;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.post-media {
+    width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+    background: #f2f2f2;
+    display: block;
+}
+
+.post-content {
+    padding: 15px;
+}
+
+.post-actions {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 12px;
+}
+
+.post-actions button {
+    border: none;
+    background: none;
+    font-size: 25px;
+}
+
+.post-caption {
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* PROFILE */
+
+.profile-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    text-align: center;
+    padding: 35px;
+    margin-top: 20px;
+}
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #d62976;
+    color: white;
+    font-size: 35px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 15px;
+}
+
+/* OTHER PAGES */
+
+.page > h2 {
+    margin-bottom: 20px;
+}
+
+.page > input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* MOBILE */
+
+.mobile-nav {
+    display: none;
+}
+
+@media(max-width: 750px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+        padding-bottom: 85px;
+    }
+
+    .topbar {
+        font-size: 14px;
+    }
+
+    .mobile-nav {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 60px;
+        justify-content: space-around;
+        align-items: center;
+        background: white;
+        border-top: 1px solid #ddd;
+        z-index: 10;
+    }
+
+    .mobile-nav button {
+        border: none;
+        background: none;
+        font-size: 24px;
+    }
+
+    .auth-card {
+        padding: 25px 18px;
+    }
+
+    .stories {
+        gap: 15px;
+    }
+}
