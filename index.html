@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaFriends - Private Social Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN SCREEN -->
+    <section id="authScreen" class="auth-screen">
+        <div class="auth-card">
+            <h1 class="logo">InstaFriends</h1>
+            <p class="subtitle">Share moments with your friends.</p>
+
+            <div id="loginForm">
+                <h2>Welcome Back!</h2>
+
+                <input type="email" id="loginEmail"
+                    placeholder="Email address">
+
+                <input type="password" id="loginPassword"
+                    placeholder="Password">
+
+                <button id="loginBtn">Log In</button>
+
+                <p class="switch-text">
+                    Don't have an account?
+                    <a href="#" id="showSignup">Sign up</a>
+                </p>
+            </div>
+
+            <div id="signupForm" class="hidden">
+                <h2>Create Account</h2>
+
+                <input type="text" id="signupName"
+                    placeholder="Full name">
+
+                <input type="text" id="signupUsername"
+                    placeholder="Username">
+
+                <input type="email" id="signupEmail"
+                    placeholder="Email address">
+
+                <input type="password" id="signupPassword"
+                    placeholder="Password">
+
+                <input type="text" id="inviteCode"
+                    placeholder="Invitation code">
+
+                <button id="signupBtn">Create Account</button>
+
+                <p class="switch-text">
+                    Already registered?
+                    <a href="#" id="showLogin">Log in</a>
+                </p>
+            </div>
+
+            <p id="authMessage" class="message"></p>
+        </div>
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <div id="mainApp" class="hidden">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h1 class="logo">InstaFriends</h1>
+
+            <nav>
+                <button class="nav-btn active" data-page="home">⌂ Home</button>
+                <button class="nav-btn" data-page="search">⌕ Search</button>
+                <button class="nav-btn" data-page="explore">✧ Explore</button>
+                <button class="nav-btn" data-page="messages">✉ Messages</button>
+                <button class="nav-btn" data-page="notifications">♡ Notifications</button>
+                <button class="nav-btn" data-page="profile">♙ Profile</button>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">Log Out</button>
+        </aside>
+
+
+        <!-- CONTENT -->
+        <main class="main-content">
+
+            <!-- HOME PAGE -->
+            <section id="homePage" class="page">
+
+                <header class="topbar">
+                    <h2>Home</h2>
+                    <span id="welcomeUser">Welcome!</span>
+                </header>
+
+                <!-- STORIES -->
+                <div class="stories">
+                    <div class="story">
+                        <div class="story-circle add-story">+</div>
+                        <span>Your Story</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-circle">A</div>
+                        <span>Aman</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-circle">R</div>
+                        <span>Rahul</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-circle">S</div>
+                        <span>Sumit</span>
+                    </div>
+                </div>
+
+                <!-- CREATE POST -->
+                <div class="create-post">
+                    <h3>Create a post</h3>
+                    <textarea id="postCaption"
+                        placeholder="What's on your mind?"></textarea>
+
+                    <input type="file" id="postImage"
+                        accept="image/*,video/*">
+
+                    <button id="createPostBtn">Share Post</button>
+                </div>
+
+                <!-- POSTS -->
+                <div id="postsContainer"></div>
+
+            </section>
+
+
+            <!-- SEARCH PAGE -->
+            <section id="searchPage" class="page hidden">
+                <h2>Search Friends</h2>
+                <input type="text" placeholder="Search username..."
+                    id="searchInput">
+                <div id="searchResults"></div>
+            </section>
+
+
+            <!-- EXPLORE PAGE -->
+            <section id="explorePage" class="page hidden">
+                <h2>Explore</h2>
+                <p>Discover posts from your friends.</p>
+            </section>
+
+
+            <!-- MESSAGES PAGE -->
+            <section id="messagesPage" class="page hidden">
+                <h2>Messages</h2>
+                <p>Your private chats will appear here.</p>
+            </section>
+
+
+            <!-- NOTIFICATIONS PAGE -->
+            <section id="notificationsPage" class="page hidden">
+                <h2>Notifications</h2>
+                <p>Your notifications will appear here.</p>
+            </section>
+
+
+            <!-- PROFILE PAGE -->
+            <section id="profilePage" class="page hidden">
+                <h2>My Profile</h2>
+                <div class="profile-card">
+                    <div class="profile-avatar" id="profileAvatar">U</div>
+                    <h3 id="profileName">User</h3>
+                    <p id="profileUsername">@username</p>
+                    <p>Welcome to InstaFriends!</p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- MOBILE NAVIGATION -->
+    <nav id="mobileNav" class="mobile-nav hidden">
+        <button data-page="home">⌂</button>
+        <button data-page="search">⌕</button>
+        <button data-page="explore">✧</button>
+        <button data-page="messages">✉</button>
+        <button data-page="profile">♙</button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
