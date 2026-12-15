@@ -166,7 +166,7 @@ $("signupBtn").addEventListener("click", async () => {
 
         if (error) throw error;
 
-        $("signupForm").reset();
+        [     "signupName",     "signupUsername",     "signupEmail",     "signupPassword",     "inviteCode" ].forEach(id => {     const field = $(id);     if (field) field.value = ""; });
 
         $("signupForm").classList.add("hidden");
         $("loginForm").classList.remove("hidden");
